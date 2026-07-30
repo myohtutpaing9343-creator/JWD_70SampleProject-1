@@ -14,6 +14,7 @@ public class UserUI {
 		System.out.println("----------Welcome------------");
 		System.out.println("1. Create Accunt\n2. login");
 		System.out.println();
+		System.out.println();
 		System.out.println("Choose Option : ");
 		int option = scan.nextInt();
 		
