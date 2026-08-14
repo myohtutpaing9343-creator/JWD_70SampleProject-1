@@ -6,7 +6,7 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
-	<classpathentry kind="lib" path="C:/lombok.jar"/>
-	<classpathentry kind="lib" path="C:/Users/BC/Downloads/mysql-connector-j-9.7.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Dell/Downloads/mysql-connector-j-8.3.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Dell/Downloads/lombok.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
